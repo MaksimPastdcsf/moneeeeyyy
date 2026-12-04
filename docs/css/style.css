@@ -1,0 +1,310 @@
+/* ===== ЧЁРНО-ОРАНЖЕВАЯ НЕОНОВАЯ ТЕМА ===== */
+:root {
+    --bg-dark: #0a0a0a;
+    --bg-card: #141414;
+    --bg-elevated: #1c1c1c;
+    --orange: #ff6b00;
+    --orange-bright: #ff8c1a;
+    --orange-glow: rgba(255, 107, 0, 0.6);
+    --text-light: #f0f0f0;
+    --text-muted: #a0a0a0;
+    --border-subtle: #2a2a2a;
+    --success: #00d97e;
+    --danger: #ff2e63;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    font-family: 'Segoe UI', 'Roboto', sans-serif;
+    min-height: 100vh;
+}
+
+/* ===== Навигация ===== */
+.navbar.bg-primary {
+    background: linear-gradient(90deg, #000000 0%, #1a0a00 50%, #000000 100%) !important;
+    border-bottom: 1px solid var(--orange);
+    box-shadow: 0 0 20px var(--orange-glow);
+}
+
+.navbar-brand {
+    color: var(--orange) !important;
+    font-weight: 700;
+    text-shadow: 0 0 10px var(--orange-glow);
+    letter-spacing: 1px;
+}
+
+.navbar-nav .nav-link {
+    color: var(--text-muted) !important;
+    transition: all 0.3s ease;
+    border-radius: 6px;
+    padding: 8px 14px !important;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--orange-bright) !important;
+    text-shadow: 0 0 12px var(--orange-glow);
+    background: rgba(255, 107, 0, 0.1);
+}
+
+/* ===== Заголовки ===== */
+h1, h2, h3 {
+    color: var(--orange);
+    text-shadow: 0 0 15px var(--orange-glow);
+    font-weight: 700;
+}
+
+/* ===== Карточки сводки ===== */
+.card {
+    background: var(--bg-card) !important;
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    border-color: var(--orange);
+    box-shadow: 0 0 25px var(--orange-glow);
+    transform: translateY(-2px);
+}
+
+.card .card-header {
+    background: var(--bg-elevated) !important;
+    color: var(--orange) !important;
+    border-bottom: 1px solid var(--border-subtle);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Карточки доходов/расходов/баланса */
+.card.bg-success,
+.card.bg-danger,
+.card.bg-info {
+    background: var(--bg-card) !important;
+    border: 1px solid var(--border-subtle) !important;
+}
+
+.card.bg-success {
+    border-left: 4px solid var(--success) !important;
+}
+.card.bg-success .card-title { color: var(--success) !important; }
+.card.bg-success:hover { box-shadow: 0 0 25px rgba(0, 217, 126, 0.4); border-color: var(--success) !important; }
+
+.card.bg-danger {
+    border-left: 4px solid var(--danger) !important;
+}
+.card.bg-danger .card-title { color: var(--danger) !important; }
+.card.bg-danger:hover { box-shadow: 0 0 25px rgba(255, 46, 99, 0.4); border-color: var(--danger) !important; }
+
+.card.bg-info {
+    border-left: 4px solid var(--orange) !important;
+}
+.card.bg-info .card-title { color: var(--orange) !important; }
+.card.bg-info:hover { box-shadow: 0 0 25px var(--orange-glow); border-color: var(--orange) !important; }
+
+.card .card-title {
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    opacity: 0.9;
+}
+
+.card .card-text {
+    color: var(--text-light) !important;
+    font-weight: 700;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+/* ===== Формы и инпуты ===== */
+.form-control,
+.form-select {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-light);
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background: var(--bg-elevated);
+    color: var(--text-light);
+    border-color: var(--orange);
+    box-shadow: 0 0 15px var(--orange-glow);
+    outline: none;
+}
+
+.form-control::placeholder {
+    color: var(--text-muted);
+}
+
+.form-select option {
+    background: var(--bg-elevated);
+    color: var(--text-light);
+}
+
+/* ===== Кнопки ===== */
+.btn-primary {
+    background: linear-gradient(135deg, var(--orange), #cc5500);
+    border: none;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px var(--orange-glow);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background: linear-gradient(135deg, var(--orange-bright), var(--orange));
+    box-shadow: 0 0 25px var(--orange-glow);
+    transform: translateY(-1px);
+    color: #fff;
+}
+
+.btn-warning {
+    background: transparent;
+    border: 1px solid var(--orange);
+    color: var(--orange);
+}
+.btn-warning:hover {
+    background: var(--orange);
+    color: #000;
+    box-shadow: 0 0 15px var(--orange-glow);
+}
+
+.btn-danger {
+    background: transparent;
+    border: 1px solid var(--danger);
+    color: var(--danger);
+}
+.btn-danger:hover {
+    background: var(--danger);
+    color: #fff;
+    box-shadow: 0 0 15px rgba(255, 46, 99, 0.6);
+}
+
+.btn-secondary {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-light);
+}
+.btn-secondary:hover {
+    border-color: var(--orange);
+    color: var(--orange);
+}
+
+/* ===== Таблица ===== */
+.table {
+    color: var(--text-light) !important;
+    border-color: var(--border-subtle);
+}
+
+.table thead th {
+    color: var(--orange) !important;
+    border-bottom: 2px solid var(--orange) !important;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    text-shadow: 0 0 8px var(--orange-glow);
+}
+
+.table tbody tr {
+    border-bottom: 1px solid var(--border-subtle);
+    transition: all 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background: rgba(255, 107, 0, 0.08) !important;
+    box-shadow: inset 0 0 15px rgba(255, 107, 0, 0.1);
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    background: var(--bg-card);
+    color: var(--text-light);
+}
+
+.table td, .table th {
+    border-color: var(--border-subtle) !important;
+    vertical-align: middle;
+}
+
+/* ===== Модальное окно ===== */
+.modal-content {
+    background: var(--bg-card);
+    border: 1px solid var(--orange);
+    box-shadow: 0 0 30px var(--orange-glow);
+    color: var(--text-light);
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.modal-title {
+    color: var(--orange);
+    text-shadow: 0 0 10px var(--orange-glow);
+}
+
+.modal-footer {
+    border-top: 1px solid var(--border-subtle);
+}
+
+.btn-close {
+    filter: invert(1) sepia(1) saturate(5) hue-rotate(10deg);
+}
+
+/* ===== Ссылки и текст ===== */
+a {
+    color: var(--orange-bright);
+    transition: all 0.2s ease;
+}
+a:hover {
+    color: var(--orange);
+    text-shadow: 0 0 10px var(--orange-glow);
+}
+
+.text-muted {
+    color: var(--text-muted) !important;
+}
+
+.text-danger {
+    color: var(--danger) !important;
+    text-shadow: 0 0 8px rgba(255, 46, 99, 0.4);
+}
+
+/* ===== Скроллбар ===== */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: var(--bg-dark);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--orange);
+    border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--orange-bright);
+    box-shadow: 0 0 10px var(--orange-glow);
+}
+
+/* ===== Адаптивность ===== */
+@media (max-width: 768px) {
+    .navbar-nav {
+        flex-direction: column;
+        gap: 4px;
+        padding-top: 10px;
+    }
+    .card .card-text.fs-3 {
+        font-size: 1.5rem !important;
+    }
+    .table {
+        font-size: 0.85rem;
+    }
+}

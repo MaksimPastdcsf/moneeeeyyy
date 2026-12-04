@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учёт финансов — Главная</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">💰 Финансы</a>
+            <div class="navbar-nav">
+                <a class="nav-link active" href="index.html">Главная</a>
+                <a class="nav-link" href="transactions.html">Транзакции</a>
+                <a class="nav-link" href="about.html">О проекте</a>
+            </div>
+        </div>
+    </nav>
+    <div class="container mt-4">
+        <h1>Обзор финансов</h1>
+        <div class="row mt-4" id="summaryCards">
+            <div class="col-md-4">
+                <div class="card text-white bg-success mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">Доходы</h5>
+                        <p class="card-text fs-3" id="totalIncome">0 ₽</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-white bg-danger mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">Расходы</h5>
+                        <p class="card-text fs-3" id="totalExpense">0 ₽</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-white bg-info mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">Баланс</h5>
+                        <p class="card-text fs-3" id="balance">0 ₽</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p class="text-muted">Данные загружаются с сервера Flask.</p>
+    </div>
+    <script src="./js/app.js"></script>
+</body>
+</html>
